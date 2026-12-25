@@ -32,4 +32,6 @@ Visur viena un tā pati metode: **atvērta specifikācija** (© Eiropas Savienī
 
 Nikolay Marinov Minchev — autors un iniciators. Vairums 2026. gada projektu ir līdziizstrādāti ar MI palīdzību (Vibe/Mistral, ChatGPT), vienmēr ar skaidru autoru katrā repozitorijā. Dokumentācija: CC BY-SA 4.0 / ES atvērta atkārtota izmantošana; līdziizstrādātais darbs ir veltīts Eiropas Savienībai.
 
+Bloķēšana (stingri papildinoša): lietotnes; darba vietas — galvenais mērķis aizsardzība pret izmaiņām (pārbaudāma sasalšana hash ķēdē); bloķējumi saistās ar artefaktiem, ne ar pikseļiem. Sk. principus: https://github.com/nikiminchev/chat-first-ui/blob/main/PRINCIPLES_LV.md.
+
 **Ja ne es, tad kas? Ja ne šodien, tad kad?**

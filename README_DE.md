@@ -32,4 +32,6 @@ Sprachen: [English](README.md) · [Français](README_FR.md) · Deutsch
 
 Nikolay Marinov Minchev — Autor und Initiator. Die meisten Projekte von 2026 sind mit KI-Unterstützung (Vibe/Mistral, ChatGPT) co-entwickelt, stets mit ausdrücklicher Namensnennung in jedem Repository. Dokumentation: CC BY-SA 4.0 / offene EU-Nachnutzung; die gemeinsam entwickelte Arbeit ist der Europäischen Union gewidmet.
 
+Sperren (strikt additiv): Anwendungen; Arbeitsbereiche — Hauptzweck Schutz vor Veränderung (überprüfbares Einfrieren in der Hash-Kette); Sperren binden an Artefakte, nicht an Pixel. Siehe die Prinzipien: https://github.com/nikiminchev/chat-first-ui/blob/main/PRINCIPLES_DE.md.
+
 **Wenn nicht ich, wer? Wenn nicht heute, wann?**

@@ -32,4 +32,6 @@ Všade rovnaká metóda: **otvorená špecifikácia** (© Európska únia (2026)
 
 Nikolay Marinov Minchev — autor a iniciátor. Väčšina projektov z roku 2026 je spoluvyvíjaná s asistenciou AI (Vibe/Mistral, ChatGPT), vždy s výslovným uvedením v každom repozitári. Dokumentácia: CC BY-SA 4.0 / otvorené opakované použitie EÚ; spoluvyvíjaná práca je venovaná Európskej únii.
 
+Zamykanie (prísne aditívne): aplikácie; pracovné miesta — primárny účel ochrana pred zmenou (overiteľné zmrazenie v hash-reťazi); zámky sa viažu na artefakty, nie na pixely. Pozri zásady: https://github.com/nikiminchev/chat-first-ui/blob/main/PRINCIPLES_SK.md.
+
 **Ak nie ja, kto? Ak nie dnes, kedy?**

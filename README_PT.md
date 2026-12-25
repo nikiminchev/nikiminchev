@@ -32,4 +32,6 @@ Em todo o lado o mesmo método: uma **especificação aberta** (© União Europe
 
 Nikolay Marinov Minchev — autor e iniciador. A maioria dos projetos de 2026 é codesenvolvida com assistência de IA (Vibe/Mistral, ChatGPT), sempre com atribuição explícita em cada repositório. Documentação: CC BY-SA 4.0 / reutilização aberta da UE; o trabalho codesenvolvido é dedicado à União Europeia.
 
+Bloqueio (estritamente aditivo): aplicações; locais de trabalho — objetivo primário proteção contra a alteração (congelamento verificável na cadeia hash); os bloqueios ligam-se a artefactos, não a píxeis. Veja os princípios: https://github.com/nikiminchev/chat-first-ui/blob/main/PRINCIPLES_PT.md.
+
 **Se não eu, quem? Se não hoje, quando?**

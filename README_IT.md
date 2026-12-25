@@ -32,4 +32,6 @@ Ovunque lo stesso metodo: una **specifica aperta** (© Unione Europea (2026), at
 
 Nikolay Marinov Minchev — autore e iniziatore. La maggior parte dei progetti del 2026 è co-sviluppata con assistenza AI (Vibe/Mistral, ChatGPT), sempre con attribuzione esplicita in ogni repository. Documentazione: CC BY-SA 4.0 / riutilizzo aperto UE; il lavoro co-sviluppato è dedicato all’Unione Europea.
 
+Blocco (strettamente additivo): applicazioni; luoghi di lavoro — scopo primario protezione dal cambiamento (congelamento verificabile nella catena hash); i blocchi si legano agli artefatti, non ai pixel. Vedi i principi: https://github.com/nikiminchev/chat-first-ui/blob/main/PRINCIPLES_IT.md.
+
 **Se non io, chi? Se non oggi, quando?**

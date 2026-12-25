@@ -32,4 +32,6 @@ Overal dezelfde methode: een **open specificatie** (© Europese Unie (2026), met
 
 Nikolay Marinov Minchev — auteur en initiatiefnemer. De meeste projecten van 2026 zijn mede ontwikkeld met AI-assistentie (Vibe/Mistral, ChatGPT), altijd met expliciete naamsvermelding in elke repository. Documentatie: CC BY-SA 4.0 / open hergebruik van de EU; het mede ontwikkelde werk is opgedragen aan de Europese Unie.
 
+Vergrendeling (strikt additief): applicaties; werkplekken — primaire doel bescherming tegen verandering (verifieerbare invriezing in de hash-keten); sloten binden aan artefacten, niet aan pixels. Zie de principes: https://github.com/nikiminchev/chat-first-ui/blob/main/PRINCIPLES_NL.md.
+
 **Als ik het niet doe, wie dan? Als het niet vandaag is, wanneer dan?**

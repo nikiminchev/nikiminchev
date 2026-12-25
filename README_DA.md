@@ -32,4 +32,6 @@ Overalt den samme metode: en **åben specifikation** (© Den Europæiske Union (
 
 Nikolay Marinov Minchev — forfatter og initiativtager. De fleste projekter fra 2026 er udviklet med AI-assistance (Vibe/Mistral, ChatGPT), altid med eksplicit forfatterskab i hvert repository. Dokumentation: CC BY-SA 4.0 / EU’s åbne genbrug; det samudviklede arbejde er dedikeret til Den Europæiske Union.
 
+Låsning (strengt additiv): applikationer; arbejdspladser — primære formål beskyttelse mod ændring (verificerbar frysning i hash-kæden); låse bindes til artefakter, ikke til pixels. Se principperne: https://github.com/nikiminchev/chat-first-ui/blob/main/PRINCIPLES_DA.md.
+
 **Hvis ikke jeg, hvem? Hvis ikke i dag, hvornår?**

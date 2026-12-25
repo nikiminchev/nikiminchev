@@ -32,4 +32,6 @@ Kaikkialla sama menetelmä: **avoin spesifikaatio** (© Euroopan unioni (2026), 
 
 Nikolay Marinov Minchev — tekijä ja aloitteentekijä. Suurin osa vuoden 2026 projekteista on kehitetty tekoälyn avustuksella (Vibe/Mistral, ChatGPT), aina eksplisiittisellä maininnalla jokaisessa arkistossa. Dokumentaatio: CC BY-SA 4.0 / EU:n avoin uudelleenkäyttö; yhteiskehitetty työ on omistettu Euroopan unionille.
 
+Lukitseminen (tiukasti lisäävä): sovellukset; työtilat — ensisijainen tarkoitus suoja muutokselta (varmistettava jäädytys hash-ketjussa); lukot sitoutuvat artefakteihin, ei pikseleihin. Ks. periaatteet: https://github.com/nikiminchev/chat-first-ui/blob/main/PRINCIPLES_FI.md.
+
 **Jos ei minä, niin kuka? Jos ei tänään, niin milloin?**

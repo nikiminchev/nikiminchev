@@ -32,4 +32,6 @@ Wszędzie ta sama metoda: **otwarta specyfikacja** (© Unia Europejska (2026), z
 
 Nikolay Marinov Minchev — autor i inicjator. Większość projektów z 2026 r. jest współrozwijana z pomocą AI (Vibe/Mistral, ChatGPT), zawsze z wyraźną atrybucją w każdym repozytorium. Dokumentacja: CC BY-SA 4.0 / otwarte ponowne użycie UE; praca współrozwijana jest dedykowana Unii Europejskiej.
 
+Blokowanie (ściśle addytywne): aplikacje; miejsca pracy — główny cel ochrona przed zmianą (weryfikowalne zamrożenie w łańcuchu hash); blokady wiążą się z artefaktami, nie z pikselami. Zobacz zasady: https://github.com/nikiminchev/chat-first-ui/blob/main/PRINCIPLES_PL.md.
+
 **Jeśli nie ja, to kto? Jeśli nie dziś, to kiedy?**

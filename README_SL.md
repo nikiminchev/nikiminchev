@@ -32,4 +32,6 @@ Povsod ista metoda: **odprta specifikacija** (© Evropska unija (2026), z obvezn
 
 Nikolay Marinov Minchev — avtor in pobudnik. Večina projektov iz leta 2026 je soustvarjenih s pomočjo UI (Vibe/Mistral, ChatGPT), vedno z izrecno navedbo v vsakem repozitoriju. Dokumentacija: CC BY-SA 4.0 / odprta ponovna uporaba EU; sodelovalno delo je posvečeno Evropski uniji.
 
+Zaklepanje (strogo aditivno): aplikacije; delovna mesta — primarni namen zaščita pred spremembo (preverljivo zamrzovanje v verigi hash); zaklepi se vežejo na artefakte, ne na piksle. Glej načela: https://github.com/nikiminchev/chat-first-ui/blob/main/PRINCIPLES_SL.md.
+
 **Če ne jaz, kdo? Če ne danes, kdaj?**

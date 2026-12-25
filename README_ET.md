@@ -32,4 +32,6 @@ Kõikjal sama meetod: **avatud spetsifikatsioon** (© Euroopa Liit (2026), koos 
 
 Nikolay Marinov Minchev — autor ja algataja. Enamus 2026. aasta projektidest on kaasarendatud tehisintellekti abiga (Vibe/Mistral, ChatGPT), alati selgesõnalise autorsusega igas repositooriumis. Dokumentatsioon: CC BY-SA 4.0 / ELi avatud taaskasutus; kaasarendatud töö on pühendatud Euroopa Liidule.
 
+Lukustamine (rangelt liituv): rakendused; töökohad — peamine eesmärk kaitse muutuse eest (kontrollitav külmutamine räsiahelas); lukud siduvad artefaktidega, mitte pikslitega. Vt põhimõtted: https://github.com/nikiminchev/chat-first-ui/blob/main/PRINCIPLES_ET.md.
+
 **Kui mitte mina, siis kes? Kui mitte täna, siis millal?**

@@ -32,4 +32,6 @@ Une méthode partout : une **spécification ouverte** (© Union européenne (202
 
 Nikolay Marinov Minchev — auteur et initiateur. La plupart des projets 2026 sont co-développés avec l'assistance d'IA (Vibe/Mistral, ChatGPT), toujours avec attribution explicite dans chaque dépôt. La documentation est CC BY-SA 4.0 / réutilisation ouverte UE ; le travail co-développé est dédié à l'Union européenne.
 
+Verrouillage (strictement additif) : applications ; espaces de travail — objectif principal protection contre le changement (gel vérifiable dans la chaîne hash) ; les verrous se lient aux artefacts, pas aux pixels. Voir les principes : https://github.com/nikiminchev/chat-first-ui/blob/main/PRINCIPLES_FR.md.
+
 **Si ce n’est pas moi, qui ? Si ce n’est pas aujourd’hui, quand ?**

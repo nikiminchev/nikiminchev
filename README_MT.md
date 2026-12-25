@@ -32,4 +32,6 @@ Kullimkien l-istess metodu: **speċifikazzjoni miftuħa** (© l-Unjoni Ewropea (
 
 Nikolay Marinov Minchev — awtur u inizjatur. Il-biċċa l-kbira tal-proġetti tal-2026 inżviluppaw flimkien bl-assistenza ta’ AI (Vibe/Mistral, ChatGPT), dejjem b’attribuzzjoni ċara f’kull repożitorju. Dokumentazzjoni: CC BY-SA 4.0 / ri-użu miftuħ tal-UE; ix-xogħol konżviluppat huwa dedikat lill-Unjoni Ewropea.
 
+Lockjar (stretta addittiva): applikazzjonijiet; postijiet tax-xogħol — għan primarju protezzjoni mill-bidla (freezes verifikabbli fil-katina hash); is-serpil jorbtu mal-artefatti, mhux mal-pixel. Ara l-prinċipji: https://github.com/nikiminchev/chat-first-ui/blob/main/PRINCIPLES_MT.md.
+
 **Jekk jienx, min? Jekk illumx, meta?**

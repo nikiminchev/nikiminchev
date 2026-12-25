@@ -32,4 +32,6 @@ Aceleași metode peste tot: o **specificație deschisă** (© Uniunea Europeană
 
 Nikolay Marinov Minchev — autor și inițiator. Majoritatea proiectelor din 2026 sunt codezvoltate cu asistență IA (Vibe/Mistral, ChatGPT), întotdeauna cu atribuire explicită în fiecare depozit. Documentația: CC BY-SA 4.0 / reutilizare deschisă UE; munca codezvoltată este dedicată Uniunii Europene.
 
+Blocarea (strict aditivă): aplicații; locuri de muncă — scop principal protecția împotriva schimbării (înghețare verificabilă în lanțul hash); blocările se leagă de artefacte, nu de pixeli. Vezi principiile: https://github.com/nikiminchev/chat-first-ui/blob/main/PRINCIPLES_RO.md.
+
 **Dacă nu eu, atunci cine? Dacă nu azi, atunci când?**

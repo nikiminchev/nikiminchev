@@ -32,4 +32,6 @@ Mindenhol ugyanaz a módszer: egy **nyílt specifikáció** (© Európai Unió (
 
 Nikolay Marinov Minchev — szerző és kezdeményező. A 2026-os projektek többsége MI-támogatással (Vibe/Mistral, ChatGPT) készült, mindig kifejezett szerzőséggel minden repóban. Dokumentáció: CC BY-SA 4.0 / nyílt EU-újrahasználat; a közösen fejlesztett munka az Európai Uniónak van ajánlva.
 
+Zárolás (szigorúan additív): alkalmazások; munkaterületek — elsődleges cél a változás elleni védelem (ellenőrizhető lefagyasztás a hash-láncban); a zárak az artefaktokhoz kötődnek, nem a pixelekhez. Lásd az elveket: https://github.com/nikiminchev/chat-first-ui/blob/main/PRINCIPLES_HU.md.
+
 **Ha nem én, ki? Ha nem ma, mikor?**

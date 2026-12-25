@@ -32,4 +32,6 @@ Visur tas pats metodas: **atvira specifikacija** (© Europos Sąjunga (2026), pr
 
 Nikolay Marinov Minchev — autorius ir iniciatorius. Dauguma 2026 m. projektų sukurti su DI pagalba (Vibe/Mistral, ChatGPT), visada su aiškia autorystės nurodymu kiekvienoje saugykloje. Dokumentacija: CC BY-SA 4.0 / ES atviras pakartotinis naudojimas; bendrai kuriama dedikuota Europos Sąjungai.
 
+Užrakinimas (griežtai papildomas): programos; darbo vietos — pagrindinis tikslas apsauga nuo pokyčių (patikrinamas įšaldymas hash grandinėje); užraktai susiję su artefaktais, o ne pikseliais. Žr. principus: https://github.com/nikiminchev/chat-first-ui/blob/main/PRINCIPLES_LT.md.
+
 **Jei ne aš, tai kas? Jei ne šiandien, tai kada?**

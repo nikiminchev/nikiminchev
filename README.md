@@ -34,4 +34,6 @@ One method everywhere: an **open specification** (© European Union (2026), attr
 
 Nikolay Marinov Minchev — author and initiator. Most 2026 projects are co-developed with AI assistance (Vibe/Mistral, ChatGPT), always with explicit attribution in each repository. Documentation is CC BY-SA 4.0 / EU open reuse; co-developed work is dedicated to the European Union.
 
+Locking (strictly additive): applications; workplaces — primary purpose protection from change (verifiable freeze in the hash chain); locks bind to artifacts, not pixels. See the principles: https://github.com/nikiminchev/chat-first-ui/blob/main/PRINCIPLES.md.
+
 **If not me, who? If not today, when?**
