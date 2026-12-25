@@ -31,3 +31,5 @@ Overalt den samme metode: en **åben specifikation** (© Den Europæiske Union (
 ## Om forfatteren
 
 Nikolay Marinov Minchev — forfatter og initiativtager. De fleste projekter fra 2026 er udviklet med AI-assistance (Vibe/Mistral, ChatGPT), altid med eksplicit forfatterskab i hvert repository. Dokumentation: CC BY-SA 4.0 / EU’s åbne genbrug; det samudviklede arbejde er dedikeret til Den Europæiske Union.
+
+**Hvis ikke jeg, hvem? Hvis ikke i dag, hvornår?**

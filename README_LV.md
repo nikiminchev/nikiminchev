@@ -31,3 +31,5 @@ Visur viena un tā pati metode: **atvērta specifikācija** (© Eiropas Savienī
 ## Par autoru
 
 Nikolay Marinov Minchev — autors un iniciators. Vairums 2026. gada projektu ir līdziizstrādāti ar MI palīdzību (Vibe/Mistral, ChatGPT), vienmēr ar skaidru autoru katrā repozitorijā. Dokumentācija: CC BY-SA 4.0 / ES atvērta atkārtota izmantošana; līdziizstrādātais darbs ir veltīts Eiropas Savienībai.
+
+**Ja ne es, tad kas? Ja ne šodien, tad kad?**

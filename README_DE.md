@@ -31,3 +31,5 @@ Sprachen: [English](README.md) · [Français](README_FR.md) · Deutsch
 ## Über
 
 Nikolay Marinov Minchev — Autor und Initiator. Die meisten Projekte von 2026 sind mit KI-Unterstützung (Vibe/Mistral, ChatGPT) co-entwickelt, stets mit ausdrücklicher Namensnennung in jedem Repository. Dokumentation: CC BY-SA 4.0 / offene EU-Nachnutzung; die gemeinsam entwickelte Arbeit ist der Europäischen Union gewidmet.
+
+**Wenn nicht ich, wer? Wenn nicht heute, wann?**

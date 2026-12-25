@@ -31,3 +31,5 @@ En todas partes el mismo método: una **especificación abierta** (© Unión Eur
 ## Sobre el autor
 
 Nikolay Marinov Minchev — autor e iniciador. La mayoría de los proyectos de 2026 están codesarrollados con asistencia de IA (Vibe/Mistral, ChatGPT), siempre con atribución explícita en cada repositorio. Documentación: CC BY-SA 4.0 / reutilización abierta de la UE; el trabajo codesarrollado está dedicado a la Unión Europea.
+
+**Si no yo, ¿quién? Si no hoy, ¿cuándo?**

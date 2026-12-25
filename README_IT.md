@@ -26,8 +26,10 @@ Lingue: [English](README.md) · [Български](README_BG.md) · [Français
 
 ## Come i progetti si collegano
 
-Ovunque lo stesso metodo: una **specifica aperta** (© Unione Europea (2026), attribuzione obbligatoria), **implementazioni concorrenti** e una **eval** che misura «come vincono le persone: vive, sane, con dignità» — non un numero di benchmark. Lo stesso principio va dai chip (iso-quality-energy-eval) all~OS (AI-OS) fino all~istruzione (ai-education-games).
+Ovunque lo stesso metodo: una **specifica aperta** (© Unione Europea (2026), attribuzione obbligatoria), **implementazioni concorrenti** e una **eval** che misura «come vincono le persone: vive, sane, con dignità» — non un numero di benchmark. Lo stesso principio va dai chip (iso-quality-energy-eval) all’OS (AI-OS) fino all’istruzione (ai-education-games).
 
-## Sull~autore
+## Sull’autore
 
-Nikolay Marinov Minchev — autore e iniziatore. La maggior parte dei progetti del 2026 è co-sviluppata con assistenza AI (Vibe/Mistral, ChatGPT), sempre con attribuzione esplicita in ogni repository. Documentazione: CC BY-SA 4.0 / riutilizzo aperto UE; il lavoro co-sviluppato è dedicato all~Unione Europea.
+Nikolay Marinov Minchev — autore e iniziatore. La maggior parte dei progetti del 2026 è co-sviluppata con assistenza AI (Vibe/Mistral, ChatGPT), sempre con attribuzione esplicita in ogni repository. Documentazione: CC BY-SA 4.0 / riutilizzo aperto UE; il lavoro co-sviluppato è dedicato all’Unione Europea.
+
+**Se non io, chi? Se non oggi, quando?**

@@ -31,3 +31,5 @@ An modh céanna ar fud na dtionscadal: **sonrasc oscailte** (© an tAontas Eorpa
 ## Maidir leis an údar
 
 Nikolay Marinov Minchev — údar agus tionscnamh. Tá an chuid is mó de thionscadail 2026 comhfhorbartha le cúnamh AI (Vibe/Mistral, ChatGPT), i gcónaí leitheantas sainráite i ngach stór. Doiciméadú: CC BY-SA 4.0 / athúsáid oscailte an AE; tá an obair chomhfhorbartha tiomnaithe don Aontas Eorpach.
+
+**Mura mise, cé? Mura inniu, cathain?**

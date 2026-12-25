@@ -31,3 +31,5 @@ Språk: [English](README.md) · [Български](README_BG.md) · [Français
 ## Om upphovsmannen
 
 Nikolay Marinov Minchev — upphovsman och initiativtagare. De flesta projekt från 2026 är medutvecklade med AI-assistans (Vibe/Mistral, ChatGPT), alltid med uttrycklig upphovsmansangivelse i varje arkiv. Dokumentation: CC BY-SA 4.0 / EU:s öppna återanvändning; det medutvecklade arbetet är dedikerat till Europeiska unionen.
+
+**Om inte jag, vem? Om inte idag, när?**

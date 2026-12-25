@@ -31,3 +31,5 @@ Overal dezelfde methode: een **open specificatie** (© Europese Unie (2026), met
 ## Over de auteur
 
 Nikolay Marinov Minchev — auteur en initiatiefnemer. De meeste projecten van 2026 zijn mede ontwikkeld met AI-assistentie (Vibe/Mistral, ChatGPT), altijd met expliciete naamsvermelding in elke repository. Documentatie: CC BY-SA 4.0 / open hergebruik van de EU; het mede ontwikkelde werk is opgedragen aan de Europese Unie.
+
+**Als ik het niet doe, wie dan? Als het niet vandaag is, wanneer dan?**

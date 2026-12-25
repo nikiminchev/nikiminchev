@@ -31,3 +31,5 @@ Všude stejná metoda: **otevřená specifikace** (© Evropská unie (2026), s p
 ## O autorovi
 
 Nikolay Marinov Minchev — autor a iniciátor. Většina projektů z roku 2026 je spoluvyvíjena s asistencí AI (Vibe/Mistral, ChatGPT), vždy s výslovným uvedením v každém repozitáři. Dokumentace: CC BY-SA 4.0 / otevřené opakované užití EU; spoluvyvíjená práce je věnována Evropské unii.
+
+**Pokud ne já, kdo? Pokud ne dnes, kdy?**

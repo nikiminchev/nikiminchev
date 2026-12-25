@@ -31,3 +31,5 @@ Kullimkien l-istess metodu: **speċifikazzjoni miftuħa** (© l-Unjoni Ewropea (
 ## Dwar l-awtur
 
 Nikolay Marinov Minchev — awtur u inizjatur. Il-biċċa l-kbira tal-proġetti tal-2026 inżviluppaw flimkien bl-assistenza ta’ AI (Vibe/Mistral, ChatGPT), dejjem b’attribuzzjoni ċara f’kull repożitorju. Dokumentazzjoni: CC BY-SA 4.0 / ri-użu miftuħ tal-UE; ix-xogħol konżviluppat huwa dedikat lill-Unjoni Ewropea.
+
+**Jekk jienx, min? Jekk illumx, meta?**

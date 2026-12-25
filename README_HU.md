@@ -31,3 +31,5 @@ Mindenhol ugyanaz a módszer: egy **nyílt specifikáció** (© Európai Unió (
 ## A szerzőről
 
 Nikolay Marinov Minchev — szerző és kezdeményező. A 2026-os projektek többsége MI-támogatással (Vibe/Mistral, ChatGPT) készült, mindig kifejezett szerzőséggel minden repóban. Dokumentáció: CC BY-SA 4.0 / nyílt EU-újrahasználat; a közösen fejlesztett munka az Európai Uniónak van ajánlva.
+
+**Ha nem én, ki? Ha nem ma, mikor?**
