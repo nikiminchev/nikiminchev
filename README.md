@@ -1,0 +1,33 @@
+# Nikolay Minchev — hub
+
+Open research and open specifications, developed with AI assistance. Guiding method: **open specification, competing implementations, exit always open** (the ARM principle) — the spec defines the track; it never runs the race.
+
+## Have a need? Start here.
+
+| If you need… | Go to | In one sentence |
+|---|---|---|
+| An AI operating system (ethical foundations, versioned chain, typed gates) | [AI-OS](https://github.com/nikiminchev/AI-OS) | AI-native OS: stable ethical foundations, evolving derived principles, hash-chained artifact store with fail-closed gates (v0.3.0, prototype runs on 5 devices). |
+| The user interface of that OS | [chat-first-ui](https://github.com/nikiminchev/chat-first-ui) | Chat-first, not UI-first: one screen, one task; if the AI can deliver it in chat, no other UI is needed. |
+| Universal, accessible interaction (any device, any ability) | [UII](https://github.com/nikiminchev/universal-interaction-interoperability) | Independence from OS, graphical environment, devices, sensory abilities, location and protocols. |
+| An open European AI accelerator standard | [iso-quality-energy-eval](https://github.com/nikiminchev/iso-quality-energy-eval) | ARM-style open accelerator spec v0.1, seeded by the European games market; the reserve is data movement, not arithmetic. |
+| Education measured by games, not exams | [ai-education-games](https://github.com/nikiminchev/ai-education-games) | The game is education's eval (report v0.3 on Zenodo, submitted to the EC). |
+| City resource forecasts on open data | [local-ai-forecasting](https://github.com/nikiminchev/local-ai-forecasting) | A city as an open system: transport, power, water, heating, health, waste; Phase 0 demo on Sofia open data. |
+| Declarative functional tests, runnable by competing drivers | [xmlium-2026](https://github.com/nikiminchev/xmlium-2026) | The scenario is the specification; independent drivers compete (ARM); readable by non-programmers. |
+| Constitutional frameworks for AI, independently evaluated | [alternative-ai-constitutions](https://github.com/nikiminchev/alternative-ai-constitutions) | Competition, cooperation and longitudinal independent evaluation of alternative constitutions. |
+| Traceability of scientific evidence over time | [versioning-of-scientific-evidence](https://github.com/nikiminchev/versioning-of-scientific-evidence) | Newer is not automatically better: changes in evidence must stay auditable. |
+| Earth's energy–mass balance, honestly quantified | [earth-energy-mass-balance](https://github.com/nikiminchev/earth-energy-mass-balance-sha256) | 1 W/m² sustained net input ≈ 179 t/year energy-equivalent mass; honest negative results included. |
+| Evidence-based modular water filtration | [modular-water-filtration](https://github.com/nikiminchev/modular-water-filtration-sha256) | When does filtration provide demonstrable public benefit at reasonable lifecycle cost? (Sofia Oblast pilot.) |
+| Finer, more repeatable mixer-tap control | [precision-ceramic-mixer-taps](https://github.com/nikiminchev/precision-ceramic-mixer-taps-sha256) | ZrO₂ + DLC sliding discs: comparative research programme for fine, reproducible flow and temperature control. |
+| A local model menu for laptop or tablet | [llm-menu](https://github.com/nikiminchev/llm-menu) | Bash menus for local llama.cpp GGUF models, cross-device chat, everything offline. |
+| A modular AI platform with constitutional layers | [Constitutional-AI-Platform](https://github.com/nikiminchev/Constitutional-AI-Platform) | Separate the model, the constitutional framework and the execution environment. |
+| The dialogue behind it all | [the-human-being-security-and-the-future](https://github.com/nikiminchev/the-human-being-security-and-the-future-sha256) | Remembering what we don't remember to think of. |
+
+Older work: [xmlium](https://github.com/nikiminchev/xmlium) (2016, Selenium functional testing — the ancestor of the ARM idea), plus software projects from 2022–2025.
+
+## How the projects connect
+
+One method everywhere: an **open specification** (© European Union (2026), attribution required), **competing implementations**, and an **eval** that measures "how do people win: alive, healthy, with dignity" — not a benchmark number. The same principle runs from chips (iso-quality-energy-eval) through OS (AI-OS) to education (ai-education-games).
+
+## About
+
+Nikolay Marinov Minchev — author and initiator. Most 2026 projects are co-developed with AI assistance (Vibe/Mistral, ChatGPT), always with explicit attribution in each repository. Documentation is CC BY-SA 4.0 / EU open reuse; co-developed work is dedicated to the European Union.
