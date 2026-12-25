@@ -1,6 +1,7 @@
 # Nikolay Minchev — hub
 
 Open research and open specifications, developed with AI assistance. Guiding method: **open specification, competing implementations, exit always open** (the ARM principle) — the spec defines the track; it never runs the race.
+Languages: English · [Français](README_FR.md) · [Deutsch](README_DE.md)
 
 ## Have a need? Start here.
 

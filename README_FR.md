@@ -1,0 +1,33 @@
+# Nikolay Minchev — hub
+
+Recherche ouverte et spécifications ouvertes, développées avec l'assistance d'IA. Méthode directrice : **spécification ouverte, implémentations concurrentes, sortie toujours ouverte** (le principe ARM) — la spécification définit la piste ; elle ne court jamais la course.
+
+Langues : [English](README.md) · Français · [Deutsch](README_DE.md)
+
+## Un besoin ? Commencez ici.
+
+| Si vous avez besoin de… | Allez à | En une phrase |
+|---|---|---|
+| Un système d'exploitation IA (fondations éthiques, chaîne versionnée, portes typées) | [AI-OS](https://github.com/nikiminchev/AI-OS) | Un OS natif IA : fondations éthiques stables, principes dérivés évolutifs, magasin d'artefacts à chaîne de hachage avec portes fail-closed (v0.3.0, prototype sur 5 appareils). |
+| L'interface utilisateur de cet OS | [chat-first-ui](https://github.com/nikiminchev/chat-first-ui) | Chat-first, not UI-first : un écran, une tâche ; si l'IA peut le livrer dans la conversation, aucune autre interface n'est nécessaire. |
+| Une interaction universelle et accessible (tout appareil, toute capacité) | [UII](https://github.com/nikiminchev/universal-interaction-interoperability) | Indépendance vis-à-vis de l'OS, de l'environnement graphique, des appareils, des capacités sensorielles, du lieu et des protocoles. |
+| Une norme ouverte d'accélérateur IA européen | [iso-quality-energy-eval](https://github.com/nikiminchev/iso-quality-energy-eval) | Spécification ouverte d'accélérateur style ARM v0.1, semée par le marché européen du jeu ; la réserve est le déplacement des données, pas l'arithmétique. |
+| L'éducation mesurée par les jeux, pas par les examens | [ai-education-games](https://github.com/nikiminchev/ai-education-games) | Le jeu est l'eval de l'éducation (rapport v0.3 sur Zenodo, soumis à la CE). |
+| Des prévisions de ressources urbaines sur données ouvertes | [local-ai-forecasting](https://github.com/nikiminchev/local-ai-forecasting) | La ville comme système ouvert : transport, électricité, eau, chauffage, santé, déchets ; démo Phase 0 sur données ouvertes de Sofia. |
+| Des tests fonctionnels déclaratifs, exécutables par des pilotes concurrents | [xmlium-2026](https://github.com/nikiminchev/xmlium-2026) | Le scénario est la spécification ; des pilotes indépendants concourent (ARM) ; lisible par des non-programmeurs. |
+| Des cadres constitutionnels pour l'IA, évalués indépendamment | [alternative-ai-constitutions](https://github.com/nikiminchev/alternative-ai-constitutions) | Concurrence, coopération et évaluation indépendante longitudinale de constitutions alternatives. |
+| La traçabilité des preuves scientifiques dans le temps | [versioning-of-scientific-evidence](https://github.com/nikiminchev/versioning-of-scientific-evidence) | Plus récent n'est pas automatiquement meilleur : les changements de preuves doivent rester audités. |
+| Le bilan énergie–masse de la Terre, quantifié honnêtement | [earth-energy-mass-balance](https://github.com/nikiminchev/earth-energy-mass-balance-sha256) | 1 W/m² d'entrée nette soutenue ≈ 179 t/an de masse équivalente-énergie ; résultats négatifs honnêtes inclus. |
+| Une filtration d'eau modulaire, fondée sur des preuves | [modular-water-filtration](https://github.com/nikiminchev/modular-water-filtration-sha256) | Quand la filtration fournit-elle un bénéfice public démontrable à un coût de cycle de vie raisonnable ? (pilote région de Sofia.) |
+| Un réglage de robinet plus fin et plus reproductible | [precision-ceramic-mixer-taps](https://github.com/nikiminchev/precision-ceramic-mixer-taps-sha256) | Disques ZrO₂ + DLC : programme de recherche comparatif pour un contrôle fin et reproductible du débit et de la température. |
+| Un menu de modèle local pour ordinateur ou tablette | [llm-menu](https://github.com/nikiminchev/llm-menu) | Menus bash pour des modèles GGUF locaux llama.cpp, discussion entre appareils, tout hors ligne. |
+| Une plateforme IA modulaire à couches constitutionnelles | [Constitutional-AI-Platform](https://github.com/nikiminchev/Constitutional-AI-Platform) | Séparer le modèle, le cadre constitutionnel et l'environnement d'exécution. |
+| Le dialogue derrière tout cela | [the-human-being-security-and-the-future](https://github.com/nikiminchev/the-human-being-security-and-the-future-sha256) | Se souvenir de ce que nous ne pensons pas à penser. |
+
+## Comment les projets se relient
+
+Une méthode partout : une **spécification ouverte** (© Union européenne (2026), attribution requise), des **implémentations concurrentes**, et une **évaluation** qui mesure « comment les gens gagnent : vivants, en bonne santé, avec dignité » — pas un chiffre de benchmark. Le même principe va des puces (iso-quality-energy-eval) à l'OS (AI-OS) jusqu'à l'éducation (ai-education-games).
+
+## À propos
+
+Nikolay Marinov Minchev — auteur et initiateur. La plupart des projets 2026 sont co-développés avec l'assistance d'IA (Vibe/Mistral, ChatGPT), toujours avec attribution explicite dans chaque dépôt. La documentation est CC BY-SA 4.0 / réutilisation ouverte UE ; le travail co-développé est dédié à l'Union européenne.
