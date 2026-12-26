@@ -24,6 +24,7 @@ All language versions of this hub README are translations from the English origi
 |---|---|---|---|
 | Kabyle (Taqbaylit) | chat-first-ui: README_KAB.md + PRINCIPLES_KAB.md (69th language there) | ChatGPT with a controlled translation prompt, human-revised; principle headings kept in English as defined terms; native review welcome | Nikolay Minchev (revision, approval), ChatGPT (draft), Vibe (normalization, QC, publishing) |
 | Chaoui (Tachawit) | chat-first-ui: README_SHY.md + PRINCIPLES_SHY.md (70th language there) | ChatGPT declined (insufficient Chaoui knowledge); draft by Vibe following the published hub Chaoui terminology, human-approved; machine translation by Mistral models degenerated and was rejected; native review explicitly welcome | Nikolay Minchev (approval), Vibe (draft, QC, publishing) |
+| Standard Algerian Tamazight (ⵜⴰⵎⴰⵣⵉⵖⵜ) | chat-first-ui: README_TZM.md + PRINCIPLES_TZM.md (71st language there) | ChatGPT declined (gave only the LANGS word); draft by Vibe following the published hub Tifinagh terminology, round-trip verified, human-approved; uncertain terminology deliberately kept in English (principle headings as defined terms, catalog, Semantics/Open questions labels); provisional, native review welcome | Nikolay Minchev (approval), Vibe (draft, round-trip QC, publishing) |
 
 ## Open translations (contributions welcome)
 
