@@ -38,18 +38,15 @@ Nikolay Marinov Minchev — מחבר און איניציאַטאָר. רובֿ �
 
 **אויב נישט איך, ווער? אויב נישט הײַנט, ווען?**
 
-<!--
-UNVERIFIED WORDS (editorial note, English for the maintainer):
-The following Yiddish renderings in this file were produced by machine translation and could not be
-verified against a YIVO dictionary. They are flagged for human/lexicographic review only - do not
-change them on the basis of another LLM's opinion.
+## Editorial note: unverified words
 
-1. בכּישׂוף (UII row, 'ability') - reads like 'kishuf' (sorcery); expected a word for ability/capacity.
-2. געשמדעוועט (About, 'co-developed') - not a recognizable Yiddish root; intro uses אַנטוויקלעט מיט הילף.
-3. אַוואַדק (local-ai-forecasting, 'waste') - not a known word; expected מיסט or אַפּפֿאַל.
-4. בײַשנעלער (iso-quality-energy-eval, 'accelerator') - not a known word; expected פֿאַרגיכערער.
-5. זיידע־אָפּהער (older work line, 'the ancestor') - non-standard; expected e.g. פֿאָרפֿאַר.
-6. אומאַנגענעמלעך (How the projects connect, 'required') - reads like 'unpleasant'; expected פֿאַרלאָנגט.
+This README was translated from the English original with AI assistance. The renderings below could not be verified against a YIVO dictionary. They are flagged for lexicographic or human review only - do not change them on the basis of another LLM's opinion.
+
+1. בכּישׂוף (UII row, "ability") - reads like "kishuf" (sorcery); expected a word for ability/capacity.
+2. געשמדעוועט (About, "co-developed") - not a recognizable Yiddish root; the intro uses אַנטוויקלעט מיט הילף.
+3. אַוואַדק (local-ai-forecasting, "waste") - not a known word; expected מיסט or אַפּפֿאַל.
+4. בײַשנעלער (iso-quality-energy-eval, "accelerator") - not a known word; expected פֿאַרגיכערער.
+5. זיידע־אָפּהער (older work line, "the ancestor") - non-standard; expected e.g. פֿאָרפֿאַר.
+6. אומאַנגענעמלעך (How the projects connect, "required") - reads like "unpleasant"; expected פֿאַרלאָנגט.
 
 Verified and already applied: צענטער, שפּראַכן, מיט, הייבט אָן דאָ, אַפּאַראַטן/אַפּאַראַט, and the locking paragraph sync.
--->
