@@ -15,9 +15,10 @@ All language versions of this hub README are translations from the English origi
 | 70 | Chaoui (Tachawit) | README_SHY.md | ChatGPT with a controlled translation prompt, human-revised | Nikolay Minchev (revision, approval), ChatGPT (draft), Vibe (restoration, QC, publishing) |
 | 71 | Standard Algerian Tamazight (ⵜⴰⵎⴰⵣⵉⵖⵜ) | README_TZM.md | ChatGPT with a controlled translation prompt (Tifinagh script), human-revised | Nikolay Minchev (revision, approval), ChatGPT (draft), Vibe (restoration, QC, publishing) |
 | 72 | Mozabite (Tumzabt) | README_MZB.md | ChatGPT with a controlled translation prompt, human-revised; provisional: uncertain terminology kept in English, broader Berber usage | Nikolay Minchev (revision, approval), ChatGPT (draft), Vibe (restoration, QC, publishing) |
+| 73 | Ngambay (Sara-Ngambay of Chad) | README_SBA.md | ChatGPT with a controlled translation prompt, human-revised; provisional: uncertain technical terminology kept in English/French; not verified by a native speaker, native review welcome | Nikolay Minchev (revision, approval), ChatGPT (draft), Vibe (normalization, QC, publishing) |
 
 ## Open translations (contributions welcome)
 
-Mozabite (MZB), Ngambay (SBA) and Kanembu (KBH) have no machine translation system today: every machine attempt degenerated and was rejected. Human translators are welcome — the English README is the source; keep the Markdown structure and links unchanged. A native-speaker review of KAB, SHY and TZM is also welcome and will be credited here.
+Kanembu (KBH) has no machine translation system today: every machine attempt degenerated and was rejected. Ngambay (SBA) is published in a provisional human-revised machine draft. Human translators are welcome — the English README is the source; keep the Markdown structure and links unchanged. A native-speaker review of KAB, SHY, TZM, MZB and SBA is also welcome and will be credited here.
 
 Licence: CC BY-SA 4.0 / EU open reuse, © European Union (2026) where marked.
