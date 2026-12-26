@@ -1,0 +1,22 @@
+# Translations — methods and contributors
+
+All language versions of this hub README are translations from the English original. Translation is co-work: it is credited honestly, by language.
+
+**Attribution rule (applies to every translation):** if a machine translation system produced a draft, it is named. If a human reviewed, corrected or hand-wrote the text, they are named first. Machine output is never published without human quality control (loops, fabricated words and untranslated fragments are rejected, not shipped).
+
+## Credits
+
+| # | Language | File | Method | Contributors |
+|---|---|---|---|---|
+| 1–67 | 24 EU official languages, then AR TR KU HE UK KA HY MK SQ, then 34 European minority/neighbouring languages | README_*.md | Batch machine translation from the English original (Mistral API, mistral-small-latest), human quality control and spot fixes | Nikolay Minchev (initiator, QC), Vibe (Mistral AI, GLM model — pipeline, QC, publishing) |
+| — | Yiddish (ייִדיש) | README_YI.md | Hand-written translation after machine attempts degenerated | Nikolay Minchev (hand-written), Vibe (QC) |
+| 68 | Chadian Arabic (عربية تشادية) | README_SHU.md | Machine translation that passed quality control (Mistral API) | Vibe (translation, QC), Nikolay Minchev (review) |
+| 69 | Kabyle (Taqbaylit) | README_KAB.md | Google Translate (tzm) via the Lingva interface, chunked; degenerated fragments re-translated and re-formulated until clean | Nikolay Minchev (human bridge, chunk translation), Google Translate (draft), Vibe (assembly, QC, publishing) |
+| 70 | Chaoui (Tachawit) | README_SHY.md | ChatGPT with a controlled translation prompt, human-revised | Nikolay Minchev (revision, approval), ChatGPT (draft), Vibe (restoration, QC, publishing) |
+| 71 | Standard Algerian Tamazight (ⵜⴰⵎⴰⵣⵉⵖⵜ) | README_TZM.md | ChatGPT with a controlled translation prompt (Tifinagh script), human-revised | Nikolay Minchev (revision, approval), ChatGPT (draft), Vibe (restoration, QC, publishing) |
+
+## Open translations (contributions welcome)
+
+Mozabite (MZB), Ngambay (SBA) and Kanembu (KBH) have no machine translation system today: every machine attempt degenerated and was rejected. Human translators are welcome — the English README is the source; keep the Markdown structure and links unchanged. A native-speaker review of KAB, SHY and TZM is also welcome and will be credited here.
+
+Licence: CC BY-SA 4.0 / EU open reuse, © European Union (2026) where marked.
