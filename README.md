@@ -22,6 +22,7 @@ Languages: [English](README.md) · [Български](README_BG.md) · [Franç
 | Finer, more repeatable mixer-tap control | [precision-ceramic-mixer-taps](https://github.com/nikiminchev/precision-ceramic-mixer-taps-sha256) | ZrO₂ + DLC sliding discs: comparative research programme for fine, reproducible flow and temperature control. |
 | A local model menu for laptop or tablet | [llm-menu](https://github.com/nikiminchev/llm-menu) | Bash menus for local llama.cpp GGUF models, cross-device chat, everything offline. |
 | A modular AI platform with constitutional layers | [Constitutional-AI-Platform](https://github.com/nikiminchev/Constitutional-AI-Platform) | Separate the model, the constitutional framework and the execution environment. |
+| Small-prime divisibility as a single-digit read | [primorial-bases](https://github.com/nikiminchev/primorial-bases) | Numeral bases as primorials: one last digit answers all small-prime divisibility tests; verified on the record Mersenne prime. |
 | The dialogue behind it all | [the-human-being-security-and-the-future](https://github.com/nikiminchev/the-human-being-security-and-the-future-sha256) | Remembering what we don't remember to think of. |
 
 Older work: [xmlium](https://github.com/nikiminchev/xmlium) (2016, Selenium functional testing — the ancestor of the ARM idea), plus software projects from 2022–2025.
