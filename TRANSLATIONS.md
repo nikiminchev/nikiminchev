@@ -14,6 +14,7 @@ All language versions of this hub README are translations from the English origi
 | 69 | Kabyle (Taqbaylit) | README_KAB.md | Google Translate (tzm) via the Lingva interface, chunked; degenerated fragments re-translated and re-formulated until clean | Nikolay Minchev (human bridge, chunk translation), Google Translate (draft), Vibe (assembly, QC, publishing) |
 | 70 | Chaoui (Tachawit) | README_SHY.md | ChatGPT with a controlled translation prompt, human-revised | Nikolay Minchev (revision, approval), ChatGPT (draft), Vibe (restoration, QC, publishing) |
 | 71 | Standard Algerian Tamazight (ⵜⴰⵎⴰⵣⵉⵖⵜ) | README_TZM.md | ChatGPT with a controlled translation prompt (Tifinagh script), human-revised | Nikolay Minchev (revision, approval), ChatGPT (draft), Vibe (restoration, QC, publishing) |
+| 72 | Mozabite (Tumzabt) | README_MZB.md | ChatGPT with a controlled translation prompt, human-revised; provisional: uncertain terminology kept in English, broader Berber usage | Nikolay Minchev (revision, approval), ChatGPT (draft), Vibe (restoration, QC, publishing) |
 
 ## Open translations (contributions welcome)
 
