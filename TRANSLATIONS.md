@@ -23,6 +23,7 @@ All language versions of this hub README are translations from the English origi
 | Language | Files | Method | Contributors |
 |---|---|---|---|
 | Kabyle (Taqbaylit) | chat-first-ui: README_KAB.md + PRINCIPLES_KAB.md (69th language there) | ChatGPT with a controlled translation prompt, human-revised; principle headings kept in English as defined terms; native review welcome | Nikolay Minchev (revision, approval), ChatGPT (draft), Vibe (normalization, QC, publishing) |
+| Chaoui (Tachawit) | chat-first-ui: README_SHY.md + PRINCIPLES_SHY.md (70th language there) | ChatGPT declined (insufficient Chaoui knowledge); draft by Vibe following the published hub Chaoui terminology, human-approved; machine translation by Mistral models degenerated and was rejected; native review explicitly welcome | Nikolay Minchev (approval), Vibe (draft, QC, publishing) |
 
 ## Open translations (contributions welcome)
 
